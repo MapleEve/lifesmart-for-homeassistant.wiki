@@ -6,54 +6,53 @@
 
 ## 📚 主要文档分类
 
-### 🌐 [LifeSmart 云平台服务接口 (v1.38)](LifeSmart-云平台服务接口-(v1.38))
-核心的 LifeSmart 云平台 API 接口文档 (112个页面)
-- 基础概念和认证
-- 用户授权系统
-- API 接口规范  
-- 核心接口定义
-- WebSocket 实时通信
-- 事件系统
+### 🌐 [云平台服务接口 (Cloud Platform API)](cloud-platform-api/1.-介绍)
+核心的 LifeSmart 云平台 API 接口文档 (107个页面)
+- [基础概念和认证](cloud-platform-api/1.-介绍)
+- [用户授权系统](cloud-platform-api/3.-智能应用获取用户授权)
+- [API 接口规范](cloud-platform-api/4.5-接口定义)  
+- [核心接口定义](cloud-platform-api/4.5.4-EpAdd-添加设备)
+- [WebSocket 实时通信](cloud-platform-api/7.3.Websocket认证)
+- [事件系统](cloud-platform-api/7.5.事件格式)
 
-### 🔧 [LifeSmart 设备规格属性说明 (v2.32)](LifeSmart-设备规格属性说明-(v2.32))
-详细的设备规格和属性说明文档 (30个页面)
-- 设备模型说明
-- 各类设备规格定义
-- 技术参数附录
-
-### ⚡ [LifeSmart云平台 ZigBee API (v2.4)](LifeSmart云平台-ZigBee-API-(v2.4))
+### ⚡ [ZigBee API](zigbee-api/1.概述)
 ZigBee 设备的专用 API 接口文档 (55个页面)
-- ZigBee设备模型
-- 控制接口和动作
-- 特定功能定义
+- [ZigBee设备模型](zigbee-api/1.1-设备模型说明)
+- [控制接口和动作](zigbee-api/2.1-控制ZigBee设备(ZigBeeCtl))
+- [特定功能定义](zigbee-api/2.5-Zigbee设备特定属性说明)
 
-### 🎮 超级碗(SPOT)遥控器API
-超级碗设备的遥控器控制API文档 (69个页面)
-- [前言](SPOT-1.前言)
-- [交互流程图](2.LifeSmart超级碗(SPOT)OpenAPI交互流程图)
-- 遥控器管理接口
-- 按键控制和红外码管理
+### 🎮 [SPOT遥控器API](spot-remote-api/1.前言)
+超级碗设备的遥控器控制API文档 (84个页面)
+- [前言](spot-remote-api/1.前言)
+- [交互流程图](spot-remote-api/2.LifeSmart超级碗(SPOT)OpenAPI交互流程图)
+- [遥控器管理接口](spot-remote-api/接口定义-GetCategory)
+- [按键控制和红外码管理](spot-remote-api/接口定义-SendKeys)
+
+### 🔧 [设备规格说明 (Device Specifications)](device-specifications/1.-说明)
+详细的设备规格和属性说明文档 (14个页面)
+- [设备模型说明](device-specifications/1.-说明)
+- [各类设备规格定义](device-specifications/5.-设备属性定义)
+- [技术参数附录](device-specifications/3.2-动态颜色DYN定义)
 
 ## 🔍 快速导航
 
 ### 常用入口页面
-- [目录](ZigBee-目录总览) - 云平台API完整目录
-- [1. 介绍](CloudAPI-1.-介绍) - 云平台介绍和使用流程
-- [4.5 接口定义](CloudAPI-4.5-接口定义) - 核心API接口总览
-- [2. 智慧设备](SPOT-2.-智慧设备) - 设备规格总览
-- [3.LifeSmart遥控器API介绍](3.LifeSmart遥控器API介绍) - 遥控器API入口
+- [云平台完整目录](zigbee-api/目录总览) - 云平台API完整目录
+- [云平台介绍](cloud-platform-api/1.-介绍) - 云平台介绍和使用流程
+- [核心API接口总览](cloud-platform-api/4.5-接口定义) - 核心API接口总览
+- [遥控器API入口](spot-remote-api/3.LifeSmart遥控器API介绍) - 遥控器API入口
 
 ### 重要技术概念
-- [4.4 设备模型说明](SPOT-4.4-设备模型说明) - 理解设备数据结构
-- [4.2.1 签名算法](CloudAPI-4.2.1-签名算法) - API请求签名方法
-- [7.3.Websocket认证](CloudAPI-7.3.Websocket认证) - 实时通信认证
-- [1.1 设备模型说明](ZigBee-1.1-设备模型说明) - 设备属性模型详解
+- [设备模型说明](spot-remote-api/4.4-设备模型说明) - 理解设备数据结构
+- [API请求签名方法](cloud-platform-api/4.2.1-签名算法) - API请求签名方法
+- [WebSocket实时通信认证](cloud-platform-api/7.3.Websocket认证) - 实时通信认证
+- [ZigBee设备属性模型详解](zigbee-api/1.1-设备模型说明) - 设备属性模型详解
 
 ### 设备类型参考
-- [2.2 开关系列(Switch Series)](2.2-开关系列(Switch-Series)) - 开关设备规格
-- [2.6 感应器系列(Sensor Series)](2.6-感应器系列(Sensor-Series)) - 传感器规格
-- [2.9 温控器系列(Thermostat Series)](2.9-温控器系列(Thermostat-Series)) - 温控器规格
-- [2.8 智能门锁(Smart Door Lock)](2.8-智能门锁(Smart-Door-Lock)) - 门锁规格
+- [开关设备规格](spot-remote-api/2.2-开关系列(Switch-Series)) - 开关设备规格
+- [传感器规格](spot-remote-api/2.6-感应器系列(Sensor-Series)) - 传感器规格
+- [温控器规格](cloud-platform-api/2.9-温控器系列(Thermostat-Series)) - 温控器规格
+- [门锁规格](cloud-platform-api/2.8-智能门锁(Smart-Door-Lock)) - 门锁规格
 
 ## 📖 关于本项目
 
