@@ -1,4 +1,4 @@
-← [上一页: 告警操作](告警操作) | [下一页: 添加KeyPad NFC用户失败](添加KeyPad-NFC用户失败)
+← [上一页: 告警操作](CloudAPI-告警操作) | [下一页: 添加KeyPad NFC用户失败](添加KeyPad-NFC用户失败)
 
 ---
 
@@ -18,6 +18,6 @@ add[nfc]", lv=0, info="0", obj="21", lc="A3QAAABmAFAGRzczXXXXXX/me/ep/2765[1]"}
 
 ---
 
-← [上一页: 告警操作](告警操作) | [下一页: 添加KeyPad NFC用户失败](添加KeyPad-NFC用户失败)
+← [上一页: 告警操作](CloudAPI-告警操作) | [下一页: 添加KeyPad NFC用户失败](添加KeyPad-NFC用户失败)
 
 [📋 返回目录](Home)

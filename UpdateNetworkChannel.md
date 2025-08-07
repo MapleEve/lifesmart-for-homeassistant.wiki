@@ -1,4 +1,4 @@
-← [上一页: ExecuteDoorLockCommand](ExecuteDoorLockCommand) | [下一页: SetValue](SetValue)
+← [上一页: ExecuteDoorLockCommand](ExecuteDoorLockCommand) | [下一页: SetValue](ZigBee-SetValue)
 
 ---
 
@@ -57,6 +57,6 @@ Channel指示当前的网络信道。
 
 ---
 
-← [上一页: ExecuteDoorLockCommand](ExecuteDoorLockCommand) | [下一页: SetValue](SetValue)
+← [上一页: ExecuteDoorLockCommand](ExecuteDoorLockCommand) | [下一页: SetValue](ZigBee-SetValue)
 
 [📋 返回目录](Home)
